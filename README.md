@@ -43,4 +43,4 @@ Run all commands from the project folder and keep Ollama running in the backgrou
 
 ## Privacy
 
-Notes, the vector database and
+Your notes, the vector database (`db/`) and your quiz history (`study.db`) stay on your machine. The models run locally through Ollama, so nothing is sent to any server.
